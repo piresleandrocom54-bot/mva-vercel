@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://mva-ai.piresleandrobrasil-c69.workers.dev/$1" }
+  ]
+}
